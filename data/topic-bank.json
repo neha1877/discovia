@@ -1,0 +1,200 @@
+[
+  {
+    "id": "arts-crafts",
+    "name": "Arts & Crafts",
+    "topics": [
+      "Origami",
+      "Card tricks",
+      "Sketching faces",
+      "Knot tying",
+      "Colour theory",
+      "Watercolour basics",
+      "Bookbinding"
+    ]
+  },
+  {
+    "id": "outdoors",
+    "name": "Outdoors",
+    "topics": [
+      "Reading a map and compass",
+      "Starting a campfire",
+      "Plant identification",
+      "Basic navigation by stars",
+      "Tying camping knots",
+      "Composting at home"
+    ]
+  },
+  {
+    "id": "music",
+    "name": "Music",
+    "topics": [
+      "Whistling",
+      "Reading sheet music",
+      "Basic guitar chords",
+      "Clapping rhythms",
+      "How sound becomes music",
+      "Singing in tune",
+      "The blues scale"
+    ]
+  },
+  {
+    "id": "science",
+    "name": "Science",
+    "topics": [
+      "Why the sky is blue",
+      "The phases of the Moon",
+      "How magnets work",
+      "Paper chromatography",
+      "How electricity flows",
+      "Cloud spotting",
+      "DNA in 10 minutes"
+    ]
+  },
+  {
+    "id": "sports",
+    "name": "Sports",
+    "topics": [
+      "Juggling three balls",
+      "Chess openings",
+      "Balance and footwork",
+      "Rules of cricket",
+      "Skipping rope tricks",
+      "Stretching basics"
+    ]
+  },
+  {
+    "id": "cooking",
+    "name": "Cooking",
+    "topics": [
+      "Knife skills",
+      "Brewing good tea",
+      "Baking bread basics",
+      "Why caramel turns brown",
+      "Making an omelette",
+      "Balancing flavours",
+      "Pickling vegetables"
+    ]
+  },
+  {
+    "id": "languages",
+    "name": "Languages",
+    "topics": [
+      "Morse code",
+      "Spanish greetings",
+      "The Greek alphabet",
+      "Sign language basics",
+      "How languages change",
+      "Japanese hiragana",
+      "Phonetic alphabet"
+    ]
+  },
+  {
+    "id": "tech",
+    "name": "Tech",
+    "topics": [
+      "How the internet works",
+      "Binary numbers",
+      "Your first line of code",
+      "How a computer stores files",
+      "Keyboard shortcuts",
+      "Basic electronics"
+    ]
+  },
+  {
+    "id": "animals",
+    "name": "Animals",
+    "topics": [
+      "Bird calls",
+      "How bees make honey",
+      "Dog body language",
+      "Tracking animal prints",
+      "How octopuses think",
+      "Keeping a houseplant alive"
+    ]
+  },
+  {
+    "id": "history",
+    "name": "History",
+    "topics": [
+      "Ancient Egypt in 15 minutes",
+      "How writing was invented",
+      "The history of the bicycle",
+      "Roman roads",
+      "The Silk Road",
+      "Medieval castles"
+    ]
+  },
+  {
+    "id": "math",
+    "name": "Math",
+    "topics": [
+      "Mental arithmetic tricks",
+      "The Fibonacci sequence",
+      "Prime numbers",
+      "Origami geometry",
+      "Probability basics",
+      "Graph theory puzzles"
+    ]
+  },
+  {
+    "id": "photography",
+    "name": "Photography",
+    "topics": [
+      "The rule of thirds",
+      "Understanding exposure",
+      "Taking photos of the Moon",
+      "Light and shadow",
+      "Portrait lighting at home",
+      "Photo editing basics"
+    ]
+  },
+  {
+    "id": "gardening",
+    "name": "Gardening",
+    "topics": [
+      "Growing herbs indoors",
+      "Seed starting",
+      "Pruning basics",
+      "Soil and compost",
+      "Watering properly",
+      "Growing tomatoes"
+    ]
+  },
+  {
+    "id": "diy",
+    "name": "DIY & Home",
+    "topics": [
+      "Lock picking",
+      "Using a drill safely",
+      "Hanging a picture level",
+      "How a fuse box works",
+      "Making a bookshelf",
+      "Sewing a button",
+      "Painting a room"
+    ]
+  },
+  {
+    "id": "games",
+    "name": "Games",
+    "topics": [
+      "Chess tactics",
+      "How to play poker",
+      "Solving a Rubik's Cube",
+      "Dice probability",
+      "Card shuffling",
+      "Go: the basics"
+    ]
+  },
+  {
+    "id": "health",
+    "name": "Health & Body",
+    "topics": [
+      "Breathing exercises",
+      "Posture at a desk",
+      "How sleep works",
+      "Stretching for beginners",
+      "How the heart pumps",
+      "First aid basics"
+    ]
+  }
+]

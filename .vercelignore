@@ -1,0 +1,9 @@
+.env
+.env.*
+.git
+node_modules
+.impeccable
+data/cache.json
+data/knowledge-graph.json
+data/feedback.json
+data/package-cache.json

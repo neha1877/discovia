@@ -1,0 +1,13 @@
+.env
+.env.*
+.DS_Store
+.impeccable/
+node_modules/
+data/cache.json
+data/daily-pick.json
+data/share-cards.json
+data/knowledge-graph.json
+data/feedback.json
+data/package-cache.json
+.vercel
+.env*.local
